@@ -3,7 +3,7 @@
 %global __requires_exclude_from ^%{_datadir}/dbeaver-ce/.*$
 
 Name:           dbeaver-ce
-Version:        26.2.5.2
+Version:        26.3.0
 Release:        1%{?dist}
 Summary:        Universal Database Manager and SQL Client
 License:        Apache-2.0
@@ -23,10 +23,10 @@ and SQL client.
 %prep
 %ifarch x86_64
 %global upstream_rpm %{SOURCE0}
-%global upstream_sha256 81fad982fb25f28989c48d994bc6d3cbfa8d51a17df768b5f7f2164905937127
+%global upstream_sha256 ce1a04b5a424b5eb67686f7876ea1cb0a85b6e7badc6ad5d10f1544afc96d894
 %else
 %global upstream_rpm %{SOURCE1}
-%global upstream_sha256 6df77ecb7ad76900bac2060a237241889c18441dcc121a6faebb8c4b1effa892
+%global upstream_sha256 116c697f4095fb6866724544d7453bb8cc08152930fb2b25fa1634c90486e9c5
 %endif
 echo "%{upstream_sha256}  %{upstream_rpm}" | sha256sum --check
 
@@ -45,6 +45,9 @@ desktop-file-validate %{buildroot}%{_datadir}/applications/dbeaver-ce.desktop
 %{_datadir}/applications/dbeaver-ce.desktop
 
 %changelog
+* Tue Dec 01 2026 OK <4374115+kappa8219@users.noreply.github.com> - 26.3.0-1
+- Update to DBeaver CE 26.3.0
+
 * Wed Nov 25 2026 OK <4374115+kappa8219@users.noreply.github.com> - 26.2.5.2-1
 - Update to DBeaver CE 26.2.5.2
 
