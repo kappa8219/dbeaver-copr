@@ -1,5 +1,5 @@
 spec := dbeaver-ce.spec
-version := 26.2.5.2
+version := 26.3.0
 release_url := https://github.com/dbeaver/dbeaver/releases/download/$(version)
 sources := dbeaver-ce-$(version)-linux-x86_64.rpm dbeaver-ce-$(version)-linux-aarch64.rpm
 
