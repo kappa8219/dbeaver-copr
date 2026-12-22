@@ -1,5 +1,7 @@
 # DBeaver Community Edition COPR packaging
 
+[![DBeaver COPR build status](https://copr.fedorainfracloud.org/coprs/ok8219/DBeaver/package/dbeaver-ce/status_image/last_build.png)](https://copr.fedorainfracloud.org/coprs/ok8219/DBeaver/package/dbeaver-ce/)
+
 This repository repackages the official DBeaver Community Edition RPMs for
 Fedora COPR. It does not build DBeaver from source. The spec downloads the
 exact upstream release assets and verifies their SHA-256 checksums before
